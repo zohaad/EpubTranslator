@@ -1,0 +1,7 @@
+__pycache__/
+.direnv/
+.envrc
+input/*
+output/*
+.DS_Store
+.python-version
